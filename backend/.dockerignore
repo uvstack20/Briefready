@@ -1,0 +1,9 @@
+target/
+.mvn/timing.properties
+.idea/
+*.iml
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db

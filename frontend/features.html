@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Features — BriefReady</title>
+  <meta name="description"
+    content="Explore BriefReady's guided brief analysis, requirement identification, missing information detection, smart client questions, deliverables checklist, and editable brief builder.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="siteHeader" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="BriefReady Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="29" height="29" rx="7" stroke="currentColor" stroke-width="1.75" />
+            <path d="M9.5 10.5H17.5C19.7091 10.5 21.5 12.067 21.5 14C21.5 15.933 19.7091 17.5 17.5 17.5H9.5V10.5Z"
+              stroke="currentColor" stroke-width="1.6" />
+            <path d="M9.5 17.5H18.5C20.7091 17.5 22.5 19.067 22.5 21C22.5 22.933 20.7091 24.5 18.5 24.5H9.5V17.5Z"
+              stroke="#C6A56B" stroke-width="1.6" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-title">BriefReady</span>
+          <span class="brand-tag">Intelligence</span>
+        </span>
+      </a>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link is-active">Features</a>
+        <a href="how-it-works.html" class="nav-link">How It Works</a>
+        <a href="workspace.html" class="nav-link">Workspace</a>
+        <a href="about.html" class="nav-link">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="authGuestGroup" class="auth-actions">
+          <button type="button" id="loginBtn" class="btn btn-ghost btn-sm">Login</button>
+          <button type="button" id="signupBtn" class="btn btn-navy btn-sm">Sign Up</button>
+        </div>
+        <div id="authUserGroup" class="auth-user-pill" hidden>
+          <span id="authUserName" class="auth-user-name"></span>
+          <button type="button" id="logoutBtn" class="btn btn-ghost btn-xs">Sign Out</button>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileNavDrawer" class="mobile-nav-drawer" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="features.html" class="mobile-nav-link is-active">Features</a>
+        <a href="how-it-works.html" class="mobile-nav-link">How It Works</a>
+        <a href="workspace.html" class="mobile-nav-link">Workspace</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <div class="mobile-nav-auth">
+          <button type="button" id="mobileLoginBtn" class="btn btn-secondary btn-sm">Login</button>
+          <button type="button" id="mobileSignupBtn" class="btn btn-navy btn-sm">Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="errorBanner" class="error-banner" role="alert" hidden>
+    <div class="container error-banner-inner">
+      <div class="error-banner-msg">
+        <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.6" />
+          <path d="M10 6V10.5M10 13.5V14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span id="errorBannerText"></span>
+      </div>
+      <button type="button" id="dismissErrorBtn" class="btn-icon" aria-label="Dismiss error">&times;</button>
+    </div>
+  </div>
+
+  <div id="liveRegion" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-kicker">Capabilities</span>
+        <h1 class="page-hero-title">The Intelligence Layer for Clear Briefs</h1>
+        <p class="page-hero-subtitle">
+          Every feature is engineered to protect delivery teams from ambiguity while giving clients a structured,
+          polished document to approve.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--surface">
+      <div class="container">
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M12 3L14.3 8.2L20 9.1L15.8 13.1L16.9 18.8L12 16L7.1 18.8L8.2 13.1L4 9.1L9.7 8.2L12 3Z"
+                  stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Guided Brief Analysis</h3>
+            <p>Deconstructs unstructured emails, Slack threads and RFPs across 13 project dimensions in seconds —
+              with a deterministic engine you can audit.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M9 12L11.2 14.2L15.5 9.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <rect x="4" y="4" width="16" height="16" rx="3.5" stroke="currentColor" stroke-width="1.6" />
+              </svg>
+            </div>
+            <h3>Requirement Identification</h3>
+            <p>Separates hard commitments and explicit exclusions—like “no login needed”—from tentative assumptions with
+              exact quote offsets.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.6" />
+                <path d="M16 16L20 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+                <path d="M11 8.5V11.5M11 13.8V14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Missing Information Detection</h3>
+            <p>Flags subjective phrases such as “modern” or “ASAP” and highlights unconfirmed budget, timeline, hosting,
+              and ownership gaps.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M4 6.5C4 5.12 5.12 4 6.5 4H17.5C18.88 4 20 5.12 20 6.5V14.5C20 15.88 18.88 17 17.5 17H9L4.5 20V6.5Z"
+                  stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M9.5 9.5H14.5M9.5 12.5H12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Smart Client Questions</h3>
+            <p>Generates plain-English clarification questions ranked P1 to P3 so you resolve kickoff blockers before
+              scoping or pricing.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M9 7H19M9 12H19M9 17H19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                <path d="M4.5 7L5.6 8.1L7.3 6.2M4.5 12L5.6 13.1L7.3 11.2M4.5 17L5.6 18.1L7.3 16.2"
+                  stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+            <h3>Deliverables Checklist</h3>
+            <p>Assembles an actionable checklist strictly from confirmed scope, letting you add manual items and track
+              completion status.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M14 4H7C5.9 4 5 4.9 5 6V18C5 19.1 5.9 20 7 20H17C18.1 20 19 19.1 19 18V9L14 4Z"
+                  stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+                <path d="M14 4V9H19M9 13H15M9 16H13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Editable Project Brief</h3>
+            <p>Refine structured brief fields or Markdown directly, save immutable version history, and export
+              client-ready briefs in one click.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container cta-band reveal">
+        <div>
+          <span class="section-kicker">Ready to Review</span>
+          <h2>Test Every Feature in the Live Workspace</h2>
+          <p class="muted">Paste any client request and watch BriefReady verify quotes, flag gaps, and draft your brief.</p>
+        </div>
+        <div class="cta-band-actions">
+          <a href="workspace.html" class="btn btn-primary btn-lg">Open Workspace</a>
+          <a href="how-it-works.html" class="btn btn-outline btn-lg">See How It Works</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand--footer">
+          <span class="brand-mark brand-mark--light" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="1.5" y="1.5" width="29" height="29" rx="7" stroke="currentColor" stroke-width="1.75" />
+              <path d="M9.5 10.5H17.5C19.7091 10.5 21.5 12.067 21.5 14C21.5 15.933 19.7091 17.5 17.5 17.5H9.5V10.5Z"
+                stroke="currentColor" stroke-width="1.6" />
+              <path d="M9.5 17.5H18.5C20.7091 17.5 22.5 19.067 22.5 21C22.5 22.933 20.7091 24.5 18.5 24.5H9.5V17.5Z"
+                stroke="#C6A56B" stroke-width="1.6" />
+            </svg>
+          </span>
+          <span class="brand-title brand-title--light">BriefReady</span>
+        </a>
+        <p class="footer-desc">
+          From vague project requests to clear, actionable briefs. An AI-assisted brief builder for clients, freelancers and small teams.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="workspace.html">Review Workspace</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@briefready.io">hello@briefready.io</a></li>
+          <li><span>Enterprise &amp; Studio Inquiries</span></li>
+          <li><span>San Francisco · Remote Worldwide</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 BriefReady. All rights reserved.</p>
+      <p class="footer-legal">Deterministic brief verification · Zero invented assumptions.</p>
+    </div>
+  </footer>
+
+  <div id="authModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">BriefReady Account</span>
+          <h2 id="authModalTitle">Sign in to BriefReady</h2>
+        </div>
+        <button type="button" id="closeAuthModalBtn" class="btn-icon" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" id="authTabLogin" class="modal-tab is-active" role="tab"
+          aria-selected="true">Login</button>
+        <button type="button" id="authTabSignup" class="modal-tab" role="tab" aria-selected="false">Sign Up</button>
+      </div>
+
+      <form id="authForm" class="modal-form" novalidate>
+        <div id="authNameGroup" class="field-group" hidden>
+          <label for="authNameInput">Full name</label>
+          <input id="authNameInput" type="text" maxlength="80" autocomplete="name" placeholder="e.g., Alex Morgan">
+        </div>
+        <div class="field-group">
+          <label for="authEmailInput">Work email</label>
+          <input id="authEmailInput" type="email" required autocomplete="email" placeholder="alex@studio.com">
+        </div>
+        <div class="field-group">
+          <label for="authPasswordInput">Password</label>
+          <input id="authPasswordInput" type="password" minlength="8" required autocomplete="current-password"
+            placeholder="At least 8 characters">
+        </div>
+        <p id="authErrorText" class="field-error" role="alert" hidden></p>
+        <p class="muted auth-note">Passwords are hashed with BCrypt and each project is private to your account.</p>
+        <button type="submit" id="authSubmitBtn" class="btn btn-primary btn-full">Sign In</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/env-config.js"></script>
+  <script type="module" src="js/common.js"></script>
+</body>
+
+</html>

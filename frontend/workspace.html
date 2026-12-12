@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workspace — BriefReady</title>
+  <meta name="description"
+    content="BriefReady Review Studio: paste client inquiries, review verified requirements, edit project briefs, manage deliverables, and export client questions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header id="siteHeader" class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="BriefReady Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="1.5" y="1.5" width="29" height="29" rx="7" stroke="currentColor" stroke-width="1.75" />
+            <path d="M9.5 10.5H17.5C19.7091 10.5 21.5 12.067 21.5 14C21.5 15.933 19.7091 17.5 17.5 17.5H9.5V10.5Z"
+              stroke="currentColor" stroke-width="1.6" />
+            <path d="M9.5 17.5H18.5C20.7091 17.5 22.5 19.067 22.5 21C22.5 22.933 20.7091 24.5 18.5 24.5H9.5V17.5Z"
+              stroke="#C6A56B" stroke-width="1.6" />
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-title">BriefReady</span>
+          <span class="brand-tag">Intelligence</span>
+        </span>
+      </a>
+
+      <nav id="primaryNav" class="primary-nav" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="how-it-works.html" class="nav-link">How It Works</a>
+        <a href="workspace.html" class="nav-link is-active">Workspace</a>
+        <a href="about.html" class="nav-link">About Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="authGuestGroup" class="auth-actions">
+          <button type="button" id="loginBtn" class="btn btn-ghost btn-sm">Login</button>
+          <button type="button" id="signupBtn" class="btn btn-navy btn-sm">Sign Up</button>
+        </div>
+        <div id="authUserGroup" class="auth-user-pill" hidden>
+          <span id="authUserName" class="auth-user-name"></span>
+          <button type="button" id="logoutBtn" class="btn btn-ghost btn-xs">Sign Out</button>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="mobileNavDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileNavDrawer" class="mobile-nav-drawer" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="features.html" class="mobile-nav-link">Features</a>
+        <a href="how-it-works.html" class="mobile-nav-link">How It Works</a>
+        <a href="workspace.html" class="mobile-nav-link is-active">Workspace</a>
+        <a href="about.html" class="mobile-nav-link">About Us</a>
+        <div class="mobile-nav-auth">
+          <button type="button" id="mobileLoginBtn" class="btn btn-secondary btn-sm">Login</button>
+          <button type="button" id="mobileSignupBtn" class="btn btn-navy btn-sm">Sign Up</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div id="errorBanner" class="error-banner" role="alert" hidden>
+    <div class="container error-banner-inner">
+      <div class="error-banner-msg">
+        <svg class="icon-sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.6" />
+          <path d="M10 6V10.5M10 13.5V14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span id="errorBannerText"></span>
+      </div>
+      <button type="button" id="dismissErrorBtn" class="btn-icon" aria-label="Dismiss error">&times;</button>
+    </div>
+  </div>
+
+  <div id="liveRegion" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <main id="main-content">
+    <section id="dashboard" class="section section--workspace section--workspace-page">
+      <div class="container">
+        <div class="section-intro section-intro--left reveal">
+          <div>
+            <span class="section-kicker">Live Interactive Workspace</span>
+            <h1 class="section-title">BriefReady Review Studio</h1>
+            <p class="section-desc">
+              Paste a real client inquiry below to analyse requirements, inspect verified source citations, and generate
+              an editable brief.
+            </p>
+          </div>
+          <div class="workspace-header-actions">
+            <button type="button" id="newRequestBtn" class="btn btn-secondary btn-sm">New Request</button>
+          </div>
+        </div>
+
+        <div id="authGate" class="card auth-gate" hidden>
+          <div class="auth-gate-copy">
+            <span class="section-kicker">Your workspace</span>
+            <h2>Sign in to save, track and share briefs</h2>
+            <p class="muted">Preview analysis is free and needs no account. Create an account to save brief
+              versions, manage your project dashboard, and export client-ready documents.</p>
+          </div>
+          <div class="auth-gate-actions">
+            <button type="button" id="authGateSignInBtn" class="btn btn-primary">Sign In</button>
+            <button type="button" id="authGateSignUpBtn" class="btn btn-secondary">Create Account</button>
+          </div>
+        </div>
+
+        <div class="dashboard-shell">
+          <div class="dashboard-top-grid">
+            <section class="card input-card" aria-labelledby="inputHeading">
+              <div class="card-head">
+                <div>
+                  <h2 id="inputHeading">Describe Your Project</h2>
+                  <p class="muted">Every unconfirmed detail stays strictly marked <strong>To be confirmed</strong>.</p>
+                </div>
+                <div class="preset-group" aria-label="Sample requests">
+                  <span class="preset-label">Samples:</span>
+                  <button type="button" class="btn btn-ghost btn-xs" data-sample="vague">Modern website quickly</button>
+                  <button type="button" class="btn btn-ghost btn-xs" data-sample="detailed">Detailed clinic
+                    site</button>
+                  <button type="button" class="btn btn-ghost btn-xs" data-sample="conflict">Conflicting scope</button>
+                </div>
+              </div>
+
+              <form id="analyzeForm" novalidate>
+                <div class="field-group">
+                  <label for="projectNameInput">Project name <span class="muted">(optional)</span></label>
+                  <input id="projectNameInput" name="projectName" type="text" maxlength="200"
+                    placeholder="Auto-derived from the request if left blank">
+                </div>
+
+                <div class="field-group">
+                  <div class="label-row">
+                    <label for="requestTextarea">Describe your idea <span class="required-mark">*</span></label>
+                    <span id="charCount" class="muted char-count">0 / 20,000</span>
+                  </div>
+                  <textarea id="requestTextarea" name="originalRequest" rows="6" minlength="10" maxlength="20000"
+                    required
+                    placeholder="Example: I need a website for my local business. Build a 5-page site with appointment booking by 15 March 2027…"></textarea>
+                  <p id="formValidationError" class="field-error" role="alert" hidden></p>
+                </div>
+
+                <details class="guided-details">
+                  <summary>Guided details <span class="muted">— optional, sharpens the brief</span></summary>
+                  <div class="guided-grid">
+                    <div class="field-group">
+                      <label for="projectTypeInput">Project type</label>
+                      <select id="projectTypeInput">
+                        <option value="">Not sure yet</option>
+                        <option>Marketing website</option>
+                        <option>Web application</option>
+                        <option>Mobile app</option>
+                        <option>Online store</option>
+                        <option>Portfolio / personal site</option>
+                        <option>Branding / design</option>
+                        <option>Other</option>
+                      </select>
+                    </div>
+                    <div class="field-group">
+                      <label for="deadlineInput">Target deadline</label>
+                      <input id="deadlineInput" type="date">
+                    </div>
+                    <div class="field-group">
+                      <label for="budgetInput">Budget range</label>
+                      <input id="budgetInput" type="text" maxlength="80" placeholder="e.g., $2,500 or ₹50,000">
+                    </div>
+                    <div class="field-group">
+                      <label for="pagesInput">Pages needed</label>
+                      <input id="pagesInput" type="text" maxlength="300" placeholder="Home, About, Services, Contact">
+                    </div>
+                    <div class="field-group">
+                      <label for="featuresInput">Key features</label>
+                      <input id="featuresInput" type="text" maxlength="300"
+                        placeholder="Contact form, booking, payments">
+                    </div>
+                    <div class="field-group">
+                      <label for="contentOwnerInput">Who provides content?</label>
+                      <select id="contentOwnerInput">
+                        <option value="">Not sure yet</option>
+                        <option>Client provides text and images</option>
+                        <option>Freelancer writes content</option>
+                        <option>Shared responsibility</option>
+                      </select>
+                    </div>
+                    <div class="field-group">
+                      <label for="audienceInput">Target audience</label>
+                      <input id="audienceInput" type="text" maxlength="200"
+                        placeholder="e.g., local patients, small businesses">
+                    </div>
+                  </div>
+                </details>
+
+                <div class="form-actions">
+                  <button type="submit" id="analyzeSaveBtn" class="btn btn-primary">Generate My Brief</button>
+                  <button type="button" id="analyzePreviewBtn" class="btn btn-secondary">Preview Only (No Save)</button>
+                </div>
+              </form>
+
+              <div id="analyzingOverlay" class="analyzing-overlay" hidden aria-live="polite">
+                <div class="analyzing-spinner" aria-hidden="true"></div>
+                <div>
+                  <strong>Analyzing Client Request…</strong>
+                  <p class="muted">Verifying exact source quotes, flagging vague wording, and drafting your brief.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="card projects-card" aria-labelledby="savedProjectsHeading">
+              <div class="card-head">
+                <div>
+                  <h2 id="savedProjectsHeading">Saved Projects</h2>
+                  <p class="muted">Reopen any saved review or brief version.</p>
+                </div>
+                <button type="button" id="refreshProjectsBtn" class="btn btn-ghost btn-xs">Refresh</button>
+              </div>
+              <div class="saved-projects-tools">
+                <label for="projectSearchInput" class="sr-only">Search projects</label>
+                <input id="projectSearchInput" type="search" placeholder="Search your projects…" maxlength="120">
+              </div>
+              <div id="savedProjectsList" class="saved-projects-list" aria-live="polite"></div>
+            </section>
+          </div>
+
+          <section id="reviewWorkspace" class="review-workspace" hidden aria-label="BriefReady Review Workspace">
+            <div class="card project-bar">
+              <div class="project-bar-main">
+                <div class="project-title-edit">
+                  <label for="activeProjectNameInput" class="sr-only">Active project name</label>
+                  <input id="activeProjectNameInput" type="text" maxlength="200" class="project-title-input">
+                  <label for="activeProjectStatusSelect" class="sr-only">Project status</label>
+                  <select id="activeProjectStatusSelect" class="status-select">
+                    <option value="DRAFT">DRAFT</option>
+                    <option value="IN_REVIEW">IN_REVIEW</option>
+                    <option value="FINALISED">FINALISED</option>
+                  </select>
+                  <button type="button" id="saveProjectMetaBtn" class="btn btn-secondary btn-sm">Update Info</button>
+                </div>
+                <div class="project-metrics-row">
+                  <div id="readinessBadge" class="readiness-pill" aria-live="polite"></div>
+                  <div id="summaryBar" class="summary-bar" aria-label="Analysis summary"></div>
+                </div>
+              </div>
+              <div class="project-bar-actions">
+                <button type="button" id="duplicateProjectBtn" class="btn btn-ghost btn-sm">Duplicate</button>
+                <button type="button" id="shareProjectBtn" class="btn btn-ghost btn-sm">Share</button>
+                <button type="button" id="downloadPdfBtn" class="btn btn-secondary btn-sm">Download PDF</button>
+                <button type="button" id="reanalyzeBtn" class="btn btn-secondary btn-sm">Re-analyse</button>
+                <button type="button" id="copyAllBtn" class="btn btn-primary btn-sm">Copy Brief + Questions</button>
+                <button type="button" id="deleteProjectBtn" class="btn btn-danger btn-sm">Delete</button>
+              </div>
+            </div>
+
+            <div class="workspace-grid">
+              <div class="workspace-col">
+                <section class="card" aria-labelledby="originalHeading">
+                  <div class="card-head">
+                    <div>
+                      <h3 id="originalHeading">Original Request</h3>
+                      <p class="muted">Source of truth with verified citations. Click any requirement below to jump to
+                        its quote.</p>
+                    </div>
+                  </div>
+                  <div id="originalHighlightedBox" class="original-box" tabindex="0"></div>
+                </section>
+
+                <section class="card" aria-labelledby="vagueHeading">
+                  <div class="card-head">
+                    <div>
+                      <h3 id="vagueHeading">Flagged Vague Terms</h3>
+                      <p class="muted">Subjective phrases that must be clarified before pricing.</p>
+                    </div>
+                  </div>
+                  <ul id="vagueTermsList" class="vague-list"></ul>
+                </section>
+
+                <section class="card" aria-labelledby="reviewItemsHeading">
+                  <div class="card-head">
+                    <div>
+                      <h3 id="reviewItemsHeading">Confirmed &amp; Unclear Requirements</h3>
+                      <p class="muted">Filter across confirmed facts, unclear wording, and missing decisions.</p>
+                    </div>
+                    <div class="filter-tabs" role="group" aria-label="Filter requirement items">
+                      <button type="button" class="filter-tab is-active" data-filter="ALL">All</button>
+                      <button type="button" class="filter-tab" data-filter="CONFIRMED">Confirmed</button>
+                      <button type="button" class="filter-tab" data-filter="UNCLEAR">Unclear</button>
+                      <button type="button" class="filter-tab" data-filter="MISSING">Missing</button>
+                    </div>
+                  </div>
+                  <ul id="reviewItemsList" class="review-list"></ul>
+                </section>
+              </div>
+
+              <div class="workspace-col">
+                <section class="card" aria-labelledby="briefHeading">
+                  <div class="card-head">
+                    <div>
+                      <h3 id="briefHeading">Editable Project Brief</h3>
+                      <p id="briefVersionMeta" class="muted">Version 1 · Only confirmed details are populated</p>
+                    </div>
+                    <div class="brief-controls">
+                      <label for="briefHistorySelect" class="sr-only">Brief version history</label>
+                      <select id="briefHistorySelect" class="version-select"
+                        aria-label="Brief version history"></select>
+                      <button type="button" id="copyBriefBtn" class="btn btn-secondary btn-sm">Copy Brief</button>
+                      <button type="button" id="saveBriefBtn" class="btn btn-primary btn-sm">Save New Version</button>
+                    </div>
+                  </div>
+
+                  <div id="briefFieldsContainer" class="brief-fields"></div>
+
+                  <div class="field-group markdown-group">
+                    <div class="label-row">
+                      <label for="briefMarkdownTextarea">Markdown Brief Document</label>
+                      <button type="button" id="syncMarkdownBtn" class="btn btn-ghost btn-xs">Sync Markdown from
+                        Fields</button>
+                    </div>
+                    <textarea id="briefMarkdownTextarea" rows="11" class="code-textarea"></textarea>
+                  </div>
+                </section>
+
+                <section class="card" aria-labelledby="deliverablesHeading">
+                  <div class="card-head">
+                    <div>
+                      <h3 id="deliverablesHeading">Deliverables Checklist</h3>
+                      <p class="muted">Built strictly from confirmed scope &amp; features, plus manual additions.</p>
+                    </div>
+                  </div>
+                  <ul id="deliverablesList" class="deliverables-list"></ul>
+                  <form id="addDeliverableForm" class="inline-add-form">
+                    <label for="newDeliverableInput" class="sr-only">Add deliverable</label>
+                    <input id="newDeliverableInput" type="text" maxlength="500" placeholder="Add a manual deliverable…">
+                    <button type="submit" id="addDeliverableBtn" class="btn btn-secondary btn-sm">Add Item</button>
+                  </form>
+                </section>
+
+                <section class="card" aria-labelledby="questionsHeading">
+                  <div class="card-head">
+                    <div>
+                      <h3 id="questionsHeading">Clarification Assistant</h3>
+                      <p class="muted">Prioritised P1 (blocks start) → P3 (can settle later). Save the client's answers
+                        to resolve each gap.</p>
+                    </div>
+                    <div class="question-actions">
+                      <button type="button" id="toggleAllQuestionsBtn" class="btn btn-ghost btn-xs">Show All</button>
+                      <button type="button" id="copyQuestionsBtn" class="btn btn-secondary btn-sm">Copy
+                        Questions</button>
+                    </div>
+                  </div>
+                  <ol id="questionsList" class="questions-list"></ol>
+                </section>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand--footer">
+          <span class="brand-mark brand-mark--light" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="1.5" y="1.5" width="29" height="29" rx="7" stroke="currentColor" stroke-width="1.75" />
+              <path d="M9.5 10.5H17.5C19.7091 10.5 21.5 12.067 21.5 14C21.5 15.933 19.7091 17.5 17.5 17.5H9.5V10.5Z"
+                stroke="currentColor" stroke-width="1.6" />
+              <path d="M9.5 17.5H18.5C20.7091 17.5 22.5 19.067 22.5 21C22.5 22.933 20.7091 24.5 18.5 24.5H9.5V17.5Z"
+                stroke="#C6A56B" stroke-width="1.6" />
+            </svg>
+          </span>
+          <span class="brand-title brand-title--light">BriefReady</span>
+        </a>
+        <p class="footer-desc">
+          From vague project requests to clear, actionable briefs. An AI-assisted brief builder for clients, freelancers and small teams.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="how-it-works.html">How It Works</a></li>
+          <li><a href="workspace.html">Review Workspace</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@briefready.io">hello@briefready.io</a></li>
+          <li><span>Enterprise &amp; Studio Inquiries</span></li>
+          <li><span>San Francisco · Remote Worldwide</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 BriefReady. All rights reserved.</p>
+      <p class="footer-legal">Deterministic brief verification · Zero invented assumptions.</p>
+    </div>
+  </footer>
+
+  <div id="authModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="section-kicker">BriefReady Account</span>
+          <h2 id="authModalTitle">Sign in to BriefReady</h2>
+        </div>
+        <button type="button" id="closeAuthModalBtn" class="btn-icon" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button type="button" id="authTabLogin" class="modal-tab is-active" role="tab"
+          aria-selected="true">Login</button>
+        <button type="button" id="authTabSignup" class="modal-tab" role="tab" aria-selected="false">Sign Up</button>
+      </div>
+
+      <form id="authForm" class="modal-form" novalidate>
+        <div id="authNameGroup" class="field-group" hidden>
+          <label for="authNameInput">Full name</label>
+          <input id="authNameInput" type="text" maxlength="80" autocomplete="name" placeholder="e.g., Alex Morgan">
+        </div>
+        <div class="field-group">
+          <label for="authEmailInput">Work email</label>
+          <input id="authEmailInput" type="email" required autocomplete="email" placeholder="alex@studio.com">
+        </div>
+        <div class="field-group">
+          <label for="authPasswordInput">Password</label>
+          <input id="authPasswordInput" type="password" minlength="8" required autocomplete="current-password"
+            placeholder="At least 8 characters">
+        </div>
+        <p id="authErrorText" class="field-error" role="alert" hidden></p>
+        <p class="muted auth-note">Passwords are hashed with BCrypt and each project is private to your account.</p>
+        <button type="submit" id="authSubmitBtn" class="btn btn-primary btn-full">Sign In</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/env-config.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

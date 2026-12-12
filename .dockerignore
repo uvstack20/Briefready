@@ -1,0 +1,12 @@
+.git
+.gitignore
+.env
+.env.*
+**/target
+**/node_modules
+backend/data
+docs
+*.log
+build-*.log
+.idea
+.vscode

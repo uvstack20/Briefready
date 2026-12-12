@@ -1,0 +1,46 @@
+# Build outputs
+target/
+build/
+out/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven / Gradle
+.mvn/timing.properties
+!.mvn/wrapper/maven-wrapper.jar
+.gradle/
+
+# Node / Frontend tools
+node_modules/
+npm-debug.log*
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+*.local.properties
+
+# Logs & Runtime
+*.log
+logs/
+tmp/
+
+# Local demo database (H2, demo profile)
+backend/data/

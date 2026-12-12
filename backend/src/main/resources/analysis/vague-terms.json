@@ -1,0 +1,289 @@
+[
+  {
+    "term": "modern",
+    "pattern": "\\bmodern\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Modern\" means different things to different people; agree on visual examples or a style reference.",
+    "question": "What does \"modern\" look like to you — can you share 2 or 3 websites whose style you like?"
+  },
+  {
+    "term": "simple",
+    "pattern": "\\bsimple\\b",
+    "category": "PAGES_SCOPE",
+    "whyItMatters": "\"Simple\" does not define the number of pages, workflows, or edge cases you expect.",
+    "question": "What exact pages and core actions should be included in a \"simple\" version?"
+  },
+  {
+    "term": "clean",
+    "pattern": "\\bclean\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Clean\" is a subjective visual preference and does not specify layout, colours, or typography.",
+    "question": "Are there specific colour palettes, fonts, or layout examples that match the \"clean\" look you want?"
+  },
+  {
+    "term": "nice",
+    "pattern": "\\bnice\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Nice\" does not describe concrete design standards or brand assets.",
+    "question": "Could you share examples of designs you consider \"nice\" so we align on expectations?"
+  },
+  {
+    "term": "beautiful",
+    "pattern": "\\bbeautiful\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Beautiful\" is subjective without brand guidelines or reference designs.",
+    "question": "What visual references or brand materials should guide the design?"
+  },
+  {
+    "term": "professional",
+    "pattern": "\\bprofessional\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Professional\" varies by industry and does not define branding, tone, or layout.",
+    "question": "What industry look-and-feel or reference sites represent the \"professional\" tone you want?"
+  },
+  {
+    "term": "user-friendly",
+    "pattern": "\\buser[- ]friendly\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"User-friendly\" does not specify which user journeys must succeed or how usability will be verified.",
+    "question": "Which key user tasks must be easiest to complete, and how will we verify usability?"
+  },
+  {
+    "term": "intuitive",
+    "pattern": "\\bintuitive\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"Intuitive\" is subjective unless tied to specific user flows and acceptance checks.",
+    "question": "What are the main user journeys that need to feel effortless, and who will sign off on them?"
+  },
+  {
+    "term": "fast",
+    "pattern": "\\bfast\\b",
+    "category": "DEADLINE",
+    "whyItMatters": "\"Fast\" can refer either to delivery speed or page-load performance targets.",
+    "question": "By \"fast\", do you mean an urgent launch date or specific page-speed requirements?"
+  },
+  {
+    "term": "quickly",
+    "pattern": "\\bquickly\\b",
+    "category": "DEADLINE",
+    "whyItMatters": "\"Quickly\" does not give a calendar date or duration, making scheduling impossible.",
+    "question": "What exact date or timeframe do you need the project delivered by?"
+  },
+  {
+    "term": "ASAP",
+    "pattern": "\\basap\\b",
+    "category": "DEADLINE",
+    "whyItMatters": "\"ASAP\" does not establish a firm target date or launch milestone.",
+    "question": "What specific target date corresponds to \"ASAP\" for your launch?"
+  },
+  {
+    "term": "soon",
+    "pattern": "\\bsoon\\b",
+    "category": "DEADLINE",
+    "whyItMatters": "\"Soon\" could mean days or months and cannot be scheduled reliably.",
+    "question": "When exactly do you hope to launch or review the first version?"
+  },
+  {
+    "term": "urgent",
+    "pattern": "\\burgent(?:ly)?\\b",
+    "category": "DEADLINE",
+    "whyItMatters": "\"Urgent\" indicates priority but not a concrete delivery date.",
+    "question": "What hard deadline makes this urgent, and are there interim milestones?"
+  },
+  {
+    "term": "cheap",
+    "pattern": "\\bcheap\\b",
+    "category": "BUDGET",
+    "whyItMatters": "\"Cheap\" does not specify a price ceiling or what scope can fit the budget.",
+    "question": "What budget range are you working within for this project?"
+  },
+  {
+    "term": "affordable",
+    "pattern": "\\baffordable\\b",
+    "category": "BUDGET",
+    "whyItMatters": "\"Affordable\" depends on your budget range and must be quantified before quoting.",
+    "question": "What target budget or price range feels comfortable for you?"
+  },
+  {
+    "term": "scalable",
+    "pattern": "\\bscalable\\b",
+    "category": "PLATFORM_TECH",
+    "whyItMatters": "\"Scalable\" could mean hundreds or millions of users, which changes architecture and cost.",
+    "question": "What expected traffic volume or future growth should the system support?"
+  },
+  {
+    "term": "robust",
+    "pattern": "\\brobust\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"Robust\" does not define concrete reliability, uptime, or error-handling criteria.",
+    "question": "What reliability, uptime, or testing criteria must be met before sign-off?"
+  },
+  {
+    "term": "good",
+    "pattern": "\\bgood\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"Good\" is subjective and does not specify measurable quality criteria.",
+    "question": "What concrete outcomes will tell us the finished work meets your standards?"
+  },
+  {
+    "term": "best",
+    "pattern": "\\bbest\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Best\" does not clarify what trade-offs matter most (cost, speed, or custom polish).",
+    "question": "What matters most for this project: launch speed, visual polish, or staying within a fixed budget?"
+  },
+  {
+    "term": "minimal",
+    "pattern": "\\bminimal\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Minimal\" could describe visual whitespace or a stripped-down feature scope.",
+    "question": "Does \"minimal\" refer to the visual aesthetic, or keeping features to a small MVP set?"
+  },
+  {
+    "term": "sleek",
+    "pattern": "\\bsleek\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Sleek\" is a subjective style word without concrete brand references.",
+    "question": "Can you share examples of sites or apps with the \"sleek\" style you have in mind?"
+  },
+  {
+    "term": "premium",
+    "pattern": "\\bpremium\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Premium\" implies custom polish or animations that significantly affect scope and cost.",
+    "question": "Which design details or interactions are essential to achieve a \"premium\" feel?"
+  },
+  {
+    "term": "high-quality",
+    "pattern": "\\bhigh[- ]quality\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"High-quality\" needs measurable standards such as browser support, speed, or review sign-off.",
+    "question": "What specific quality checks or devices must the project pass before final sign-off?"
+  },
+  {
+    "term": "some",
+    "pattern": "\\bsome\\b",
+    "category": "PAGES_SCOPE",
+    "whyItMatters": "\"Some\" leaves the exact count and scope open-ended.",
+    "question": "How many items specifically do you need where you mentioned \"some\"?"
+  },
+  {
+    "term": "a few",
+    "pattern": "\\ba\\s+few\\b",
+    "category": "PAGES_SCOPE",
+    "whyItMatters": "\"A few\" does not establish a firm count of pages, features, or revisions.",
+    "question": "What exact count should we plan for instead of \"a few\"?"
+  },
+  {
+    "term": "etc.",
+    "pattern": "\\betc\\.?(?=\\s|$|[,;)\\]])",
+    "category": "FEATURES",
+    "whyItMatters": "\"Etc.\" implies unlisted requirements that can cause unexpected scope creep later.",
+    "question": "Can you list the remaining items covered by \"etc.\" so nothing is missed?"
+  },
+  {
+    "term": "basic",
+    "pattern": "\\bbasic\\b",
+    "category": "FEATURES",
+    "whyItMatters": "\"Basic\" varies widely between clients and leaves out required fields or workflows.",
+    "question": "Which specific capabilities must be included in the \"basic\" feature set?"
+  },
+  {
+    "term": "standard",
+    "pattern": "\\bstandard\\b",
+    "category": "FEATURES",
+    "whyItMatters": "\"Standard\" assumes an unspoken default instead of listing exact deliverables.",
+    "question": "Which specific features or pages do you consider \"standard\" for this project?"
+  },
+  {
+    "term": "like [competitor]",
+    "pattern": "\\blike\\s+(?:(?-i:[A-Z][A-Za-z0-9.-]+)|airbnb|uber|amazon|shopify|netflix|stripe|spotify|instagram|notion)\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "Comparing to another product does not specify which features or design traits you actually want.",
+    "question": "Which specific features or layout ideas from that reference product do you want to include?"
+  },
+  {
+    "term": "seamless",
+    "pattern": "\\bseamless(?:ly)?\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"Seamless\" describes a feeling, not a testable flow or hand-off between steps.",
+    "question": "Which exact steps must feel seamless, and what should happen when something goes wrong?"
+  },
+  {
+    "term": "easy",
+    "pattern": "\\beasy(?:\\s+to\\s+use)?\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"Easy\" needs a target user and specific tasks before it can be verified.",
+    "question": "Who needs to find it easy, and which tasks must they complete without help?"
+  },
+  {
+    "term": "flexible",
+    "pattern": "\\bflexible\\b",
+    "category": "FEATURES",
+    "whyItMatters": "\"Flexible\" can mean editable content, configurable layouts, or open-ended scope.",
+    "question": "What exactly should be flexible — content, design, pricing, or the feature set?"
+  },
+  {
+    "term": "powerful",
+    "pattern": "\\bpowerful\\b",
+    "category": "FEATURES",
+    "whyItMatters": "\"Powerful\" does not list the capabilities that matter or the trade-offs you accept.",
+    "question": "Which capabilities make it \"powerful\" for your users, and which can wait?"
+  },
+  {
+    "term": "interactive",
+    "pattern": "\\binteractive\\b",
+    "category": "FEATURES",
+    "whyItMatters": "\"Interactive\" could mean animation, forms, dashboards, or real-time features.",
+    "question": "What should visitors be able to interact with, and what response should they see?"
+  },
+  {
+    "term": "engaging",
+    "pattern": "\\bengaging\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Engaging\" is measured differently by every stakeholder and needs concrete examples.",
+    "question": "Can you share examples of pages or campaigns that feel engaging to you?"
+  },
+  {
+    "term": "innovative",
+    "pattern": "\\binnovative\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Innovative\" does not define whether you want novel interactions, content, or positioning.",
+    "question": "What would make this feel innovative to your audience, and what is off-limits?"
+  },
+  {
+    "term": "stunning",
+    "pattern": "\\bstunning\\b",
+    "category": "DESIGN_BRANDING",
+    "whyItMatters": "\"Stunning\" is purely subjective without references, brand assets, or a visual direction.",
+    "question": "Which 2 or 3 sites capture the \"stunning\" look you have in mind?"
+  },
+  {
+    "term": "world-class",
+    "pattern": "\\bworld[- ]class\\b",
+    "category": "ACCEPTANCE_CRITERIA",
+    "whyItMatters": "\"World-class\" sets an expectation without measurable acceptance criteria.",
+    "question": "What measurable standards — speed, accessibility, content depth — define world-class here?"
+  },
+  {
+    "term": "several",
+    "pattern": "\\bseveral\\b",
+    "category": "PAGES_SCOPE",
+    "whyItMatters": "\"Several\" leaves the exact count of pages or features open to interpretation.",
+    "question": "How many exactly should we plan for where you said \"several\"?"
+  },
+  {
+    "term": "various",
+    "pattern": "\\bvarious\\b",
+    "category": "PAGES_SCOPE",
+    "whyItMatters": "\"Various\" hides a list of items that still need to be scoped and estimated.",
+    "question": "Which specific items are covered by \"various\"?"
+  },
+  {
+    "term": "a lot",
+    "pattern": "\\ba\\s+lot\\b",
+    "category": "PAGES_SCOPE",
+    "whyItMatters": "\"A lot\" does not give a quantity that can be estimated or checked.",
+    "question": "Roughly how many pages, products, or items does \"a lot\" mean?"
+  }
+]

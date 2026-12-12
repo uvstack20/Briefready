@@ -1,0 +1,16 @@
+{
+  "buildCommand": "if [ -n \"$BRIEFREADY_API_BASE\" ]; then printf 'window.BRIEFREADY_API_BASE = \"%s\";\\n' \"$BRIEFREADY_API_BASE\" > js/env-config.js; else echo '// Using default API_BASE'; fi",
+  "outputDirectory": ".",
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+      ]
+    }
+  ]
+}
